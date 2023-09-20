@@ -1,1 +1,1 @@
-Welcome to the edux wiki!
+[Rules & Guidelines for New Developers](https://github.com/Samyssmile/edux/wiki/Rules-&-Guidelines-for-New-Developers)
