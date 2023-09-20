@@ -17,7 +17,7 @@ Build Tool: We utilize Gradle for dependency management and project builds. Fami
 ### Testing
 * Unit Tests: Consistently write unit tests for new methods and classes using JUnit.
 * Integration Tests: If your feature intersects with several components, ensure you create and pass integration tests.
-* Performance: It's pivotal to benchmark critical performance code sections. While accuracy is paramount, avoidable inefficiencies should be identified and rectified.
+* Performance: It's pivotal to benchmark critical performance code sections. While accuracy is paramount, avoidable inefficiencies should be identified and rectified.We run our test in a parallel mode.
 
 ### Collaboration & Communication
 * Issues: Whenever you encounter bugs or have feature suggestions, raise relevant GitHub issues. Ensure you describe them clearly and categorize with appropriate labels.
