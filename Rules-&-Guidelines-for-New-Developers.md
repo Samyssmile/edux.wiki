@@ -1,6 +1,3 @@
-# Welcome to the EDUX Project
-
-## Rules & Guidelines for New Developers
 Welcome aboard! We're thrilled to have you join our development team. As we aim to maintain a harmonious and productive development process, we've outlined some essential rules and guidelines. Please familiarize yourself with them before diving in.
 
 ### **Setup & Environment**:
