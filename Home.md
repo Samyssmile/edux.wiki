@@ -1,2 +1,2 @@
-[Rules & Guidelines for New Developers](https://github.com/Samyssmile/edux/wiki/Rules-&-Guidelines-for-New-Developers)
+[Rules & Guidelines for New Developers](https://github.com/Samyssmile/edux/wiki/Rules-&-Guidelines-for-New-Developers)<br>
 [Learning materials](https://github.com/Samyssmile/edux/wiki/Learning-materials)
