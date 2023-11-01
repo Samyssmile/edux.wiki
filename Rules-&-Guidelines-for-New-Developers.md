@@ -5,7 +5,7 @@ JDK Version: Ensure you have JDK 17 or the latest approved version for the proje
 Build Tool: We utilize Gradle for dependency management and project builds. Familiarize yourself with its basic operations.
 
 ### Coding Standards
-* Style Guide: We adhere to the standards set by Google Code Formatter for Java. Ensure your code is formatted accordingly.
+* Style Guide: We adhere to the standards set by **Google Code Formatter for Java**. Ensure your code is formatted accordingly.
 * Comments: While writing comprehensive comments is encouraged, prioritize making your methods and classes self-explanatory and intuitive.
 * Commit Messages: Aim for clear and concise commit messages, highlighting the essence of your change. For instance: Fixes memory leak in Matrix multiplication method.
 
