@@ -1,7 +1,7 @@
 Welcome aboard! We're thrilled to have you join our development team. As we aim to maintain a harmonious and productive development process, we've outlined some essential rules and guidelines. Please familiarize yourself with them before diving in.
 
 ### **Setup & Environment**:
-JDK Version: Ensure you have JDK 17 or the latest approved version for the project installed.
+JDK Version: Ensure you have JDK 21 or the latest approved version for the project installed.
 Build Tool: We utilize Gradle for dependency management and project builds. Familiarize yourself with its basic operations.
 
 ### Coding Standards
