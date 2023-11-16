@@ -19,7 +19,8 @@ In **Convolutional Neural Networks (CNNs)**, a **tensor** is essentially a multi
 In summary, tensors are a powerful and flexible way to represent and manipulate the data that CNNs need to learn from. Their multi-dimensional nature, coupled with efficiency and compatibility with modern computing hardware, makes them indispensable in building and training deep learning models.
 
 ### Java Example
-`public class Tensor {
+```java
+public class Tensor {
     private int batches;
     private int channels;
     private int rows;
