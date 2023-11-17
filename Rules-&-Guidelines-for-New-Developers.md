@@ -30,3 +30,8 @@ Build Tool: We utilize Gradle for dependency management and project builds. Fami
 * Thank you for committing to our shared vision. With your expertise, dedication, and adherence to these guidelines, our Java ML Library is poised for unparalleled success. For any queries or clarifications, feel free to connect with the project lead or any experienced team member.
 
 To innovation and beyond!
+
+### Tools
+[FractalityLab - Our tool for image generation](https://github.com/Samyssmile/edux/wiki/FractalityLab)
+### Edux stands for self education
+[Learning materials](https://github.com/Samyssmile/edux/wiki/Learning-materials)
