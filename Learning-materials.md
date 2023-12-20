@@ -4,7 +4,7 @@
 * [A Brief Introduction to Machine Learning for Engineers](https://arxiv.org/pdf/1709.02840.pdf) - Fundametal Basics about machine learning
 * [The Art of Image Processing with Java](https://charity.cs.uwlax.edu/artofimageprocessing/ArtOfImageProcessingTrailer.pdf) - Superb theoretical foundation
 * [What is a Tensor?](https://medium.datadriveninvestor.com/what-is-the-tensor-in-deep-learning-77c2af7224a1) - Quick explaination about Tensors
-* [Deeplearning Book](https://www.deeplearningbook.org) - Convolutional Networks and much more
+* [An MIT Press book about Deep learning](https://www.deeplearningbook.org) - Convolutional Networks and much more
 
 ## Contribution
 If you come across any noteworthy content, kindly modify this page to incorporate the relevant resource.
