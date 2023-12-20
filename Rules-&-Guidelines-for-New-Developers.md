@@ -6,22 +6,25 @@ Build Tool: We utilize Gradle for dependency management and project builds. Fami
 
 ### Coding Standards
 * Style Guide: We adhere to the standards set by **Google Code Formatter for Java**. Ensure your code is formatted accordingly.
-* Comments: While writing comprehensive comments is encouraged, prioritize making your methods and classes self-explanatory and intuitive.
-* Commit Messages: Aim for clear and concise commit messages, highlighting the essence of your change. For instance: Fixes memory leak in Matrix multiplication method.
+* Comments: While writing comprehensive comments is encouraged, prioritize **making your methods and classes self-explanatory and intuitive**.
+* Commit Messages: Aim for clear and concise commit messages, highlighting the essence of your change. For instance: fix(#6): Fixes memory leak in Matrix multiplication method. 
 
 ### Version Control (GitHub Specifics)
 * Branching: For every task or feature, create a fresh branch. Use the naming conventions: feature/<feature-name> or bugfix/<issue-number>.
 * Pull Requests: Upon completing and testing your feature, initiate a pull request (PR) against the main or the designated development branch.
 * Code Reviews: Each PR must undergo a review by at least one developer. Address all comments and feedback before finalizing the merge.
+* Some more commit message examples
+
+   * chore(#66): Comments removed
+   * fix(#88): NPE in Matrix class fixed
+   * feat(#45): Support Vector Machine Feature implemented
 
 ### Testing
 * Unit Tests: Consistently write unit tests for new methods and classes using JUnit.
-* Integration Tests: If your feature intersects with several components, ensure you create and pass integration tests.
-* Performance: It's pivotal to benchmark critical performance code sections. While accuracy is paramount, avoidable inefficiencies should be identified and rectified.We run our test in a parallel mode.
 
 ### Collaboration & Communication
 * Issues: Whenever you encounter bugs or have feature suggestions, raise relevant GitHub issues. Ensure you describe them clearly and categorize with appropriate labels.
-* Just ask: Questions? Just ask the team.
+* Just ask: Questions? Just ask the team. Use our discord: [EDUX DISCORD](https://discord.gg/DGKkDRCmgZ)
 * Respect & Open-mindedness: Approach team discussions and critiques with an open heart and mind. Respect the diversity of thoughts and inputs.
 
 ### Continuous Learning:
